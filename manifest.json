@@ -5,8 +5,8 @@
   "description": "A mobile-first first-person horror escape game. Gather the Key, Fuel, and Large Battery across a moonlit island to power the electric boat.",
   "start_url": "./",
   "scope": "./",
-  "display": "standalone",
-  "orientation": "any",
+  "display": "fullscreen",
+  "orientation": "landscape",
   "background_color": "#0a1220",
   "theme_color": "#0a1220",
   "icons": [
