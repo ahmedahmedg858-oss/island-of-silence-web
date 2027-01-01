@@ -12,8 +12,6 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="Silence" />
     <link rel="manifest" href="./manifest.json">
-    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
-    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
     <title>Island of Silence</title>
     <meta
       name="description"
@@ -29,13 +27,26 @@
   <script>window.addEventListener('error',function(e){document.body.style.background='#0a1220';document.body.style.color='#fff';document.body.innerHTML='<pre style="padding:16px;white-space:pre-wrap">JS Error: '+(e.message||e.type)+'</pre>';});</script></head>
   <body data-state="title">
     <div id="root"></div>
-    <script type="module" src="./src/main.tsx"></script>
-  <script>
+    <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
     // disabled for white-screen debug: navigator.serviceWorker.register('./service-worker.js').catch(() => {});
   });
 }
 </script>
+
+<div id="ios-build-notice" style="position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#070b14;color:#e5e7eb;font-family:system-ui,sans-serif;padding:24px;text-align:center;z-index:9999;">
+  <div style="max-width:460px;border:1px solid rgba(255,255,255,.15);border-radius:16px;padding:24px;background:#0f172a;">
+    <h1 style="margin:0 0 10px;font-size:22px;">Island of Silence</h1>
+    <p style="margin:0 0 16px;line-height:1.6;color:#cbd5e1;">
+      تمت إزالة مراجع <code>src/main.tsx</code> المكسورة لإيقاف الشاشة البيضاء.
+      المستودع يحتوي حالياً على ملفات الغلاف فقط ويحتاج إلى رفع ناتج البناء (<code>dist/</code>) لتشغيل مشهد Three.js الكامل.
+    </p>
+    <button onclick="location.reload()" style="padding:10px 18px;border:0;border-radius:10px;background:#2563eb;color:#fff;font-weight:600;cursor:pointer;">
+      إعادة المحاولة
+    </button>
+  </div>
+</div>
+
 </body>
 </html>
